@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+# Data mentah kuesioner memuat nama responden: jangan diunggah.
+*.xlsx
+*.csv
+!data/data_penelitian.xlsx
